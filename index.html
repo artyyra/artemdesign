@@ -3,210 +3,266 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Артём Радыгин — сайты для бизнеса, Владивосток</title>
-<meta name="description" content="Веб-дизайнер и разработчик Артём Радыгин. Одностраничные и многостраничные сайты для компаний любого масштаба, модуль бронирования и админка. Цены от 14 000 ₽.">
+<title>Артём Радыгин - сайты для бизнеса, Владивосток</title>
+<meta name="description" content="Веб-дизайнер и разработчик Артём Радыгин. Одностраничные и многостраничные сайты, модуль бронирования и админка. Одностраничный сайт от 14 000 ₽ за 5-7 дней.">
 <link rel="canonical" href="https://artemdesign.ru/">
-<meta name="theme-color" content="#EFEDE6">
+<meta name="theme-color" content="#EDEDEA">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="artemdesign.ru">
 <meta property="og:url" content="https://artemdesign.ru/">
-<meta property="og:title" content="Артём Радыгин — сайты для бизнеса">
-<meta property="og:description" content="Одностраничные и многостраничные сайты для компаний любого масштаба. Владивосток. Цены от 14 000 ₽.">
+<meta property="og:title" content="Артём Радыгин - сайты для бизнеса">
+<meta property="og:description" content="Сайты, которые удобно открыть с телефона. Бронирование, админка, версия для телефона. Владивосток. От 14 000 ₽.">
 <meta property="og:image" content="https://artemdesign.ru/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Артём Радыгин — делаю сайты для бизнеса. Владивосток">
+<meta property="og:image:alt" content="Артём Радыгин - делаю сайты, которые удобно открыть с телефона">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
-<link rel="preload" href="fonts/cormorant-garamond-cyrillic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/manrope-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/about-400.webp" as="image">
+<link rel="preload" href="fonts/geologica-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cormorant-garamond-cyrillic-500-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
 <script>document.documentElement.classList.add('js')</script>
 <script src="js/main.js" defer></script>
+<script src="js/anim.js" defer></script>
 </head>
 <body>
+<div class="pre" id="pre" aria-hidden="true">
+  <svg class="pre__frame" id="pre-frame"><rect class="pre__track" id="pre-track" pathLength="1"/><rect class="pre__bar" id="pre-bar" pathLength="1"/></svg>
+  <div class="pre__mid">
+    <div class="pre__ava"><img src="img/about-400.webp" width="400" height="400" alt=""></div>
+    <p class="pre__name">Артём Радыгин</p>
+    <p class="mono pre__what">Веб-дизайн · разработка</p>
+  </div>
+  <span class="mono pre__n" id="pre-n">000</span>
+</div>
+<div class="cur" id="cur" aria-hidden="true"><span class="cur__label" id="cur-label"></span></div>
 <a class="skip" href="#main">Перейти к содержимому</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 16 16"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></symbol>
 </svg>
 
-<header class="hud">
-  <div class="wrap mono">
-    <a class="hud__name" href="#top">Артём Радыгин</a>
-    <span>Владивосток<span class="hud__time" aria-hidden="true"> · <time id="clock">--:--</time> GMT+10</span></span>
-    <span class="hud__coords" aria-hidden="true">43.12°N 131.89°E</span>
-    <nav class="hud__nav" aria-label="Разделы">
-      <a href="#works">Работы</a>
-      <a href="#prices">Цены</a>
-      <a href="#process">Процесс</a>
-      <a href="#contacts">Контакты</a>
-    </nav>
-  </div>
+<div class="frame">
+<header class="top">
+  <a class="logo" href="#top" aria-label="Артём Радыгин, наверх"><img class="logo__ava" src="img/about-400.webp" width="40" height="40" alt="">Артём Радыгин <i>design</i></a>
+  <nav class="nav" aria-label="Разделы">
+    <a href="#works">Работы</a><a href="#services">Что входит</a><a href="#prices">Цены</a><a href="#about">Обо мне</a><a href="#faq">Вопросы</a>
+  </nav>
+  <a class="btn btn--dark btn--sm" href="#contacts">Написать</a>
 </header>
 
 <main id="main">
-
   <!-- 1. ПЕРВЫЙ ЭКРАН -->
-  <section class="hero" id="top">
-    <div class="wrap hero__grid">
-      <div class="hero__head">
-        <p class="mono hero__label hero__fade">[01] — веб-дизайнер и разработчик</p>
-        <h1 class="hero__title">
-          <span class="sr-only">Делаю сайты для бизнеса.</span>
-          <!-- Печатающийся текст: слова меняются по кругу. Список слов — в атрибуте data-type через «|». -->
-          <span aria-hidden="true">
-            <span class="line"><span>Делаю сайты</span></span>
-            <span class="line"><span>для <i class="hl" id="type-word" data-type="бизнеса|гостиниц|агентств|вас">бизнеса</i>.</span></span>
-          </span>
-        </h1>
-      </div>
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="orbit" aria-hidden="true"></div><div class="orbit orbit--sm" aria-hidden="true"></div>
+    <p class="mono kicker"><span data-scramble>Веб-дизайн и разработка · Владивосток</span><span class="clock" id="clock"></span></p>
+    <h1 id="hero-title" class="h1" data-split>Делаю сайты, <i>которые удобно открыть с&nbsp;телефона</i></h1>
+    <p class="lead">Одностраничные и многостраничные сайты, модуль бронирования и&nbsp;админка - для компаний любого масштаба.</p>
+    <div class="cta" id="hero-cta">
+      <a class="btn btn--dark" href="https://wa.me/79089884884" target="_blank" rel="noopener">Написать в WhatsApp <span class="btn__ic"><svg><use href="#i-arrow"/></svg></span></a>
+      <a class="btn btn--light" href="https://t.me/artyyin" target="_blank" rel="noopener">Telegram <span class="btn__ic"><svg><use href="#i-arrow"/></svg></span></a>
+      <a class="btn btn--light" href="https://max.ru/u/f9LHodD0cOJtEj8_iA19902Yo01-WHfpEOih9MLzcV7LoJ5UbYwZzejPh-I" target="_blank" rel="noopener">MAX <span class="btn__ic"><svg><use href="#i-arrow"/></svg></span></a>
+    </div>
+    <p class="note">Цену и сроки называю до старта работы</p>
 
-      <div class="hero__side hero__fade">
-        <p class="hero__lead">Артём Радыгин. Сайты для компаний любого масштаба — от&nbsp;одной страницы до многостраничного сайта с&nbsp;бронированием. <i>Владивосток.</i></p>
-        <div class="btns" id="hero-cta">
-          <a class="btn btn--ink" href="https://wa.me/79089884884" target="_blank" rel="noopener">Написать в WhatsApp <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn--accent" href="https://t.me/artyyin" target="_blank" rel="noopener">Написать в Telegram <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn--ghost" href="https://max.ru/u/f9LHodD0cOJtEj8_iA19902Yo01-WHfpEOih9MLzcV7LoJ5UbYwZzejPh-I" target="_blank" rel="noopener">Написать в MAX <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </div>
+    <a class="stage" data-cursor="Работы ↓" href="#works" aria-label="Смотреть работы">
+      <div class="browser">
+        <div class="browser__bar" aria-hidden="true"><b></b><b></b><b></b><span>gorodymore.ru</span></div>
+        <img src="img/works/gorodymore-1200.webp" srcset="img/works/gorodymore-640.webp 640w, img/works/gorodymore-1200.webp 1200w, img/works/gorodymore-1800.webp 1800w" sizes="(min-width: 1100px) 900px, 96vw" width="1200" height="750" alt="Сайт агентства недвижимости «Город у моря»" fetchpriority="high">
       </div>
+      <div class="tag"><p class="mono">Работа I · Владивосток</p><b>Агентство недвижимости «Город у&nbsp;моря»</b><span>многостраничный сайт</span></div>
+      <div class="phone"><img src="img/works/petrovsk-m-390.webp" srcset="img/works/petrovsk-m-390.webp 390w, img/works/petrovsk-m.webp 780w" sizes="200px" width="390" height="844" alt="Сайт отеля «Петровскъ» на телефоне"></div>
+    </a>
+  </section>
 
-      <a class="stack" href="#works" aria-label="Смотреть работы">
-        <figure class="shot shot--b" aria-hidden="true">
-          <img src="img/works/gusarsky-1200.webp" srcset="img/works/gusarsky-640.webp 640w, img/works/gusarsky-1200.webp 1200w" sizes="(min-width: 1000px) 380px, 92vw" width="1200" height="750" alt="">
-          <figcaption>II — мини-отель, Омск</figcaption>
-        </figure>
-        <figure class="shot shot--a">
-          <img src="img/works/gorodymore-1200.webp" srcset="img/works/gorodymore-640.webp 640w, img/works/gorodymore-1200.webp 1200w, img/works/gorodymore-1800.webp 1800w" sizes="(min-width: 1000px) 430px, 92vw" width="1200" height="750" alt="Сайт агентства недвижимости «Город у моря»" fetchpriority="high">
-          <figcaption>I — агентство недвижимости, Владивосток</figcaption>
-        </figure>
+  <div class="strip">
+    <div class="rule" aria-hidden="true"></div>
+    <div class="strip__in">
+      <ul class="chips" aria-label="С чем работаю">
+        <li>Чистый код</li><li>WordPress</li><li>Тильда</li><li>TravelLine</li><li>Контур.Отель</li>
+      </ul>
+      <p class="mono">3 живых сайта · Владивосток · Омск · Махачкала</p>
+    </div>
+  </div>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker__track">
+    <span>Одностраничные сайты <b>✦</b> Многостраничные сайты <b>✦</b> Онлайн-бронирование <b>✦</b> Админка для правок <b>✦</b> Версия для телефона <b>✦</b> </span><span>Одностраничные сайты <b>✦</b> Многостраничные сайты <b>✦</b> Онлайн-бронирование <b>✦</b> Админка для правок <b>✦</b> Версия для телефона <b>✦</b> </span>
+  </div></div>
+
+  <!-- 2. РАБОТЫ -->
+  <section class="section" id="works" aria-labelledby="works-title">
+    <div class="rule" aria-hidden="true"></div>
+    <div class="head">
+      <h2 class="h2" id="works-title" data-reveal>Работы - <i>живые сайты</i></h2>
+      <p class="head__aside" data-reveal>Не макеты, а сайты, которые уже открываются у клиентов. Нажмите, чтобы посмотреть.</p>
+    </div>
+
+    <article class="case" data-reveal>
+      <a class="case__media" data-cursor="Смотреть сайт ↗" href="https://gorodymore.ru" target="_blank" rel="noopener" aria-label="Открыть gorodymore.ru">
+        <div class="browser"><div class="browser__bar" aria-hidden="true"><b></b><b></b><b></b><span>gorodymore.ru</span></div>
+          <img src="img/works/gorodymore-1200.webp" srcset="img/works/gorodymore-640.webp 640w, img/works/gorodymore-1200.webp 1200w, img/works/gorodymore-1800.webp 1800w" sizes="(min-width: 1000px) 60vw, 92vw" width="1200" height="750" loading="lazy" decoding="async" alt="Главная страница сайта агентства недвижимости «Город у моря»"></div>
+        <div class="phone"><img src="img/works/gorodymore-m-390.webp" srcset="img/works/gorodymore-m-390.webp 390w, img/works/gorodymore-m.webp 780w" sizes="180px" width="390" height="844" loading="lazy" decoding="async" alt="Сайт «Город у моря» на телефоне"></div>
+      </a>
+      <div class="case__text">
+        <p class="mono case__n" data-scramble>I / Владивосток</p>
+        <h3 class="h3">Агентство недвижимости «Город у&nbsp;моря»</h3>
+        <p>Многостраничный сайт с каталогом объектов. Объекты, сотрудников и тексты агентство меняет само через админку. Заявки с сайта приходят на почту и сохраняются в админке.</p>
+        <ul class="tags"><li>Каталог</li><li>Админка</li><li>Заявки</li></ul>
+        <a class="link" href="https://gorodymore.ru" target="_blank" rel="noopener">gorodymore.ru <svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </article>
+
+    <article class="case" data-reveal>
+      <a class="case__media" data-cursor="Смотреть сайт ↗" href="https://gusarsky.ru" target="_blank" rel="noopener" aria-label="Открыть gusarsky.ru">
+        <div class="browser"><div class="browser__bar" aria-hidden="true"><b></b><b></b><b></b><span>gusarsky.ru</span></div>
+          <img src="img/works/gusarsky-1200.webp" srcset="img/works/gusarsky-640.webp 640w, img/works/gusarsky-1200.webp 1200w, img/works/gusarsky-1800.webp 1800w" sizes="(min-width: 1000px) 60vw, 92vw" width="1200" height="750" loading="lazy" decoding="async" alt="Главная страница сайта мини-отеля «Гусарский»"></div>
+        <div class="phone"><img src="img/works/gusarsky-m-390.webp" srcset="img/works/gusarsky-m-390.webp 390w, img/works/gusarsky-m.webp 780w" sizes="180px" width="390" height="844" loading="lazy" decoding="async" alt="Сайт «Гусарский» на телефоне"></div>
+      </a>
+      <div class="case__text">
+        <p class="mono case__n" data-scramble>II / Омск</p>
+        <h3 class="h3">Мини-отель «Гусарский»</h3>
+        <p>Многостраничный сайт мини-отеля. Гость выбирает даты и бронирует номер прямо на сайте - через модуль Контур.Отель.</p>
+        <ul class="tags"><li>Онлайн-бронирование</li><li>Контур.Отель</li></ul>
+        <a class="link" href="https://gusarsky.ru" target="_blank" rel="noopener">gusarsky.ru <svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </article>
+
+    <article class="case" data-reveal>
+      <a class="case__media" data-cursor="Смотреть сайт ↗" href="https://hotel-m.ru" target="_blank" rel="noopener" aria-label="Открыть hotel-m.ru">
+        <div class="browser"><div class="browser__bar" aria-hidden="true"><b></b><b></b><b></b><span>hotel-m.ru</span></div>
+          <img src="img/works/petrovsk-1200.webp" srcset="img/works/petrovsk-640.webp 640w, img/works/petrovsk-1200.webp 1200w, img/works/petrovsk-1800.webp 1800w" sizes="(min-width: 1000px) 60vw, 92vw" width="1200" height="750" loading="lazy" decoding="async" alt="Главная страница сайта отеля «Петровскъ»"></div>
+        <div class="phone"><img src="img/works/petrovsk-m-390.webp" srcset="img/works/petrovsk-m-390.webp 390w, img/works/petrovsk-m.webp 780w" sizes="180px" width="390" height="844" loading="lazy" decoding="async" alt="Сайт «Петровскъ» на телефоне"></div>
+      </a>
+      <div class="case__text">
+        <p class="mono case__n" data-scramble>III / Махачкала</p>
+        <h3 class="h3">Отель «Петровскъ»</h3>
+        <p>Новый сайт вместо старого. Перенёс содержимое и адреса страниц, чтобы сайт не потерял позиции в поиске. Бронирование через TravelLine, тексты и фото отель меняет сам в админке.</p>
+        <ul class="tags"><li>Редизайн</li><li>TravelLine</li><li>Админка</li></ul>
+        <a class="link" href="https://hotel-m.ru" target="_blank" rel="noopener">hotel-m.ru <svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </article>
+  </section>
+
+  <!-- 3. ЧТО ВХОДИТ -->
+  <section class="section" id="services" aria-labelledby="services-title">
+    <div class="rule" aria-hidden="true"></div>
+    <div class="head">
+      <h2 class="h2" id="services-title" data-reveal>Что входит <i>в&nbsp;сайт</i></h2>
+      <p class="head__aside" data-reveal>Это есть в любом сайте - и в одностраничном, и в многостраничном. Всё делаю сам, от дизайна до запуска на вашем домене.</p>
+    </div>
+    <div class="bento">
+      <div class="cell" data-reveal><span class="cell__n mono">01</span><h3>Дизайн под ваш бизнес</h3><p>Не шаблон. Сначала макет - вы смотрите и вносите правки.</p></div>
+      <div class="cell" data-reveal data-delay="1"><span class="cell__n mono">02</span><h3>Версия для телефона</h3><p>Кнопки WhatsApp и Telegram под пальцем, текст читается без увеличения.</p></div>
+      <div class="cell" data-reveal data-delay="2"><span class="cell__n mono">03</span><h3>Настройка для поиска</h3><p>Заголовки, описания страниц, карта сайта, превью ссылки для мессенджеров.</p></div>
+      <div class="cell" data-reveal data-delay="3"><span class="cell__n mono">04</span><h3>Домен и хостинг на вас</h3><p>Помогаю выбрать и оформить. Сайт и адрес остаются вашими.</p></div>
+    </div>
+
+    <div class="addons-head" data-reveal>
+      <p class="mono">Можно добавить к сайту</p>
+      <p class="addons-head__note">Подключаю по задаче, оплачивается отдельно</p>
+    </div>
+    <div class="addons">
+      <div class="addon" data-reveal>
+        <span class="addon__plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
+        <h3>Онлайн-бронирование</h3>
+        <p>Модуль вашей системы прямо на сайте - TravelLine, Контур.Отель и другие. Гость выбирает даты и бронирует сам, брони приходят туда же, куда и сейчас.</p>
+        <div class="addon__foot"><span class="addon__sum">4&nbsp;000-7&nbsp;000&nbsp;₽</span></div>
+      </div>
+      <div class="addon" data-reveal data-delay="1">
+        <span class="addon__plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
+        <h3>Админка</h3>
+        <p>Меняете тексты, фото и цены сами, без программиста. На сайте с каталогом - добавляете и убираете объекты.</p>
+        <div class="addon__foot"><span class="addon__sum">5&nbsp;000-8&nbsp;000&nbsp;₽</span></div>
+      </div>
+      <a class="cell cell--dark" data-cursor="Написать ↗" href="#contacts" data-reveal data-delay="2">
+        <span class="cell__plus" aria-hidden="true"><svg><use href="#i-plus"/></svg></span>
+        <h3><i>Сначала -</i><br>дизайн, потом код</h3>
+        <p>Разработку начинаю, когда вам нравится макет.</p>
+        <span class="link">Обсудить сайт <svg><use href="#i-arrow"/></svg></span>
       </a>
     </div>
   </section>
 
-  <div class="marquee" role="presentation">
-    <div class="marquee__track">
-      <div class="marquee__group">
-        <span>Одностраничные сайты</span><span class="dot"></span>
-        <span>Многостраничные сайты</span><span class="dot"></span>
-        <span>Бронирование для гостиниц</span><span class="dot"></span>
-        <span>Админка для правок</span><span class="dot"></span>
-      </div>
-      <div class="marquee__group" aria-hidden="true">
-        <span>Одностраничные сайты</span><span class="dot"></span>
-        <span>Многостраничные сайты</span><span class="dot"></span>
-        <span>Бронирование для гостиниц</span><span class="dot"></span>
-        <span>Админка для правок</span><span class="dot"></span>
-      </div>
+  <!-- 4. ЦЕНЫ -->
+  <section class="section" id="prices" aria-labelledby="prices-title">
+    <div class="rule" aria-hidden="true"></div>
+    <div class="head">
+      <h2 class="h2" id="prices-title" data-reveal>Цены <i>и&nbsp;сроки</i></h2>
+      <p class="head__aside" data-reveal>Цены стартовые. Точную сумму и срок называю после короткого разговора о задаче - и фиксирую до начала работы.</p>
     </div>
-  </div>
+    <p class="mono plabel" data-reveal>Сайт</p>
+    <ul class="plist">
+      <li class="prow" data-reveal><span class="prow__name">Одностраничный сайт</span><span class="prow__time mono">5-7 дней</span><span class="prow__sum">от 14&nbsp;000&nbsp;₽</span></li>
+      <li class="prow" data-reveal><span class="prow__name">Многостраничный сайт</span><span class="prow__time mono">10-14 дней</span><span class="prow__sum">от 18&nbsp;000&nbsp;₽</span></li>
+    </ul>
+    <p class="mono plabel" data-reveal>Можно добавить</p>
+    <ul class="plist">
+      <li class="prow" data-reveal><span class="prow__name">Модуль бронирования для гостиницы</span><span class="prow__time mono">&nbsp;</span><span class="prow__sum">4&nbsp;000-7&nbsp;000&nbsp;₽</span></li>
+      <li class="prow" data-reveal><span class="prow__name">Админка - сами меняете тексты, фото и цены</span><span class="prow__time mono">&nbsp;</span><span class="prow__sum">5&nbsp;000-8&nbsp;000&nbsp;₽</span></li>
+    </ul>
+    <p class="pnote" data-reveal>Домен и хостинг оформляются на вас и оплачиваются отдельно: домен .ru - около 200&nbsp;₽ в год, хостинг - примерно 5&nbsp;000-6&nbsp;000&nbsp;₽ в год.</p>
+  </section>
 
-  <!-- 2. РАБОТЫ -->
-  <section class="section dark works" id="works" aria-labelledby="works-title">
-    <div class="wrap">
-      <div class="section__head">
-        <h2 class="section__title" id="works-title" data-reveal>Работы</h2>
-        <span class="mono">Живые сайты</span>
-      </div>
+  <!-- 5. КАК ПРОХОДИТ РАБОТА -->
+  <section class="section" id="process" aria-labelledby="process-title">
+    <div class="rule" aria-hidden="true"></div>
+    <div class="head">
+      <h2 class="h2" id="process-title" data-words>Вы видите дизайн <i>до&nbsp;того, как я&nbsp;начну разработку</i></h2>
+    </div>
+    <ol class="steps">
+      <li data-reveal><span class="steps__n">I</span><h3>Знакомство и задача</h3><p>Обсуждаем ваш бизнес, для кого сайт и что на нём должно быть.</p></li>
+      <li data-reveal data-delay="1"><span class="steps__n">II</span><h3>Макет</h3><p>Рисую дизайн, показываю, вносим правки.</p></li>
+      <li data-reveal data-delay="2"><span class="steps__n">III</span><h3>Разработка</h3><p>Собираю сайт, настраиваю под телефоны, подключаю нужные модули.</p></li>
+      <li data-reveal data-delay="3"><span class="steps__n">IV</span><h3>Запуск и передача</h3><p>Публикую сайт на вашем домене и передаю вам доступы.</p></li>
+    </ol>
+  </section>
 
-      <div class="works__grid">
-        <article class="work" data-reveal>
-          <a href="https://gorodymore.ru" target="_blank" rel="noopener">
-            <div class="work__frame">
-              <img src="img/works/gorodymore-640.webp" srcset="img/works/gorodymore-640.webp 640w, img/works/gorodymore-1200.webp 1200w, img/works/gorodymore-1800.webp 1800w" sizes="(min-width: 800px) 46vw, 92vw" width="1200" height="750" loading="lazy" decoding="async" alt="Главная страница сайта агентства недвижимости «Город у моря»">
-            </div>
-            <p class="mono work__meta">I / многостраничный сайт / Владивосток</p>
-            <h3 class="work__title">Агентство недвижимости «Город у&nbsp;моря» <span class="work__url">gorodymore.ru <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></span></h3>
-          </a>
-        </article>
-
-        <article class="work" data-reveal data-delay="1">
-          <a href="https://gusarsky.ru" target="_blank" rel="noopener">
-            <div class="work__frame">
-              <img src="img/works/gusarsky-640.webp" srcset="img/works/gusarsky-640.webp 640w, img/works/gusarsky-1200.webp 1200w, img/works/gusarsky-1800.webp 1800w" sizes="(min-width: 800px) 46vw, 92vw" width="1200" height="750" loading="lazy" decoding="async" alt="Главная страница сайта мини-отеля «Гусарский»">
-            </div>
-            <p class="mono work__meta">II / многостраничный сайт / Омск</p>
-            <h3 class="work__title">Мини-отель «Гусарский» <span class="work__url">gusarsky.ru <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></span></h3>
-          </a>
-        </article>
-
-        <article class="work" data-reveal>
-          <a href="https://hotel-m.ru/new-design/" target="_blank" rel="noopener">
-            <div class="work__frame">
-              <img src="img/works/petrovsk-640.webp" srcset="img/works/petrovsk-640.webp 640w, img/works/petrovsk-1200.webp 1200w, img/works/petrovsk-1800.webp 1800w" sizes="(min-width: 800px) 46vw, 92vw" width="1200" height="750" loading="lazy" decoding="async" alt="Главная страница сайта отеля «Петровскъ»">
-            </div>
-            <p class="mono work__meta">III / многостраничный сайт / Махачкала</p>
-            <h3 class="work__title">Отель «Петровскъ» <span class="work__url">hotel-m.ru <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></span></h3>
-          </a>
-        </article>
-
-        <!-- [ЗАПОЛНИТЬ] Работа IV — так же, как III. -->
-        <article class="work" data-reveal data-delay="1" hidden>
-          <a href="https://ЗАПОЛНИТЬ" target="_blank" rel="noopener">
-            <div class="work__frame">
-              <img src="img/works/ЗАПОЛНИТЬ-640.webp" srcset="img/works/ЗАПОЛНИТЬ-640.webp 640w, img/works/ЗАПОЛНИТЬ-1200.webp 1200w, img/works/ЗАПОЛНИТЬ-1800.webp 1800w" sizes="(min-width: 800px) 46vw, 92vw" width="1200" height="750" loading="lazy" decoding="async" alt="[ЗАПОЛНИТЬ]">
-            </div>
-            <p class="mono work__meta">IV / [ЗАПОЛНИТЬ тип сайта] / [ЗАПОЛНИТЬ город]</p>
-            <h3 class="work__title">[ЗАПОЛНИТЬ название] <span class="work__url">[ЗАПОЛНИТЬ адрес] <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></span></h3>
-          </a>
-        </article>
+  <!-- 6. ОБО МНЕ -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="rule" aria-hidden="true"></div>
+    <div class="about">
+      <figure class="about__pic" data-reveal><img src="img/about.webp" srcset="img/about-400.webp 400w, img/about.webp 800w" sizes="(min-width: 1100px) 420px, 240px" width="800" height="800" loading="lazy" decoding="async" alt="Артём Радыгин - портрет-иллюстрация"></figure>
+      <div class="about__text">
+        <p class="mono kicker-l" data-scramble>Обо мне</p>
+        <h2 class="h2" id="about-title" data-reveal>Я Артём. <i>Делаю сайты сам - от&nbsp;макета до&nbsp;запуска</i></h2>
+        <p data-reveal>Живу во Владивостоке, работаю с клиентами по всей России. Вы общаетесь напрямую со мной - без менеджеров и пересказов.</p>
+        <p data-reveal>Рисую дизайн, собираю сайт, подключаю бронирование и админку, переношу всё на ваш домен. Пишу простым языком и заранее говорю, сколько это стоит и сколько займёт.</p>
+        <div class="cta cta--left" data-reveal>
+          <a class="btn btn--dark" href="https://wa.me/79089884884" target="_blank" rel="noopener">Написать в WhatsApp <span class="btn__ic"><svg><use href="#i-arrow"/></svg></span></a>
+          <a class="btn btn--light" href="https://t.me/artyyin" target="_blank" rel="noopener">Telegram <span class="btn__ic"><svg><use href="#i-arrow"/></svg></span></a>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 3. УСЛУГИ И ЦЕНЫ -->
-  <section class="section prices" id="prices" aria-labelledby="prices-title">
-    <div class="wrap prices__grid">
-      <div>
-        <h2 class="section__title" id="prices-title" data-reveal>Цены</h2>
-        <p class="prices__note" data-reveal data-delay="1">Цены — стартовые. Точную сумму называю после короткого разговора о&nbsp;задаче.</p>
-      </div>
-      <ul class="prices__list">
-        <li class="price" data-reveal><span class="price__name">Одностраничный сайт</span><span class="price__sum">от 14&nbsp;000&nbsp;₽</span></li>
-        <li class="price" data-reveal data-delay="1"><span class="price__name">Многостраничный сайт</span><span class="price__sum">от 18&nbsp;000&nbsp;₽</span></li>
-        <li class="price" data-reveal data-delay="2"><span class="price__name">Модуль бронирования для гостиницы</span><span class="price__sum">4&nbsp;000–7&nbsp;000&nbsp;₽</span></li>
-        <li class="price" data-reveal data-delay="3"><span class="price__name">Админка, чтобы вы сами меняли контент</span><span class="price__sum">5&nbsp;000–8&nbsp;000&nbsp;₽</span></li>
-      </ul>
+  <!-- 7. ВОПРОСЫ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="rule" aria-hidden="true"></div>
+    <div class="head">
+      <h2 class="h2" id="faq-title" data-reveal>Частые <i>вопросы</i></h2>
+    </div>
+    <div class="faq">
+      <details data-reveal><summary>Сколько времени займёт сайт? <span class="faq__ic" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></summary><p>Одностраничный - 5-7 дней, многостраничный - 10-14 дней. Точный срок называю до начала работы.</p></details>
+      <details data-reveal><summary>Кто платит за домен и хостинг? <span class="faq__ic" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></summary><p>Они оформляются на вас, и оплачиваете их вы - так сайт и адрес остаются вашими. Домен .ru стоит около 200&nbsp;₽ в год, хостинг - примерно 5&nbsp;000-6&nbsp;000&nbsp;₽ в год. Помогу всё выбрать и настроить.</p></details>
+      <details data-reveal><summary>Смогу ли я сам менять тексты и фото? <span class="faq__ic" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></summary><p>Да, если подключить админку (5&nbsp;000-8&nbsp;000&nbsp;₽). Через неё меняете тексты, фото, цены, а на сайте с каталогом - добавляете и убираете объекты.</p></details>
+      <details data-reveal><summary>У меня гостиница. Можно бронирование прямо на сайте? <span class="faq__ic" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></summary><p>Да. Подключаю модуль системы, с которой вы уже работаете, - например, TravelLine или Контур.Отель. Брони приходят туда же, куда и сейчас.</p></details>
+      <details data-reveal><summary>Что нужно от меня? <span class="faq__ic" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></summary><p>Рассказать о бизнесе, прислать фото, контакты и цены. Тексты помогу написать. Если у вас уже есть сайт или карточка на Яндекс Картах, многое возьму оттуда.</p></details>
+      <details data-reveal><summary>Можно сначала посмотреть, как будет выглядеть? <span class="faq__ic" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></summary><p>Да, так и работаю: сначала макет, вы вносите правки, и только потом я начинаю разработку.</p></details>
     </div>
   </section>
 
-  <!-- 4. КАК ПРОХОДИТ РАБОТА -->
-  <section class="section process" id="process" aria-labelledby="process-title">
-    <div class="wrap">
-      <h2 class="sr-only" id="process-title">Как проходит работа</h2>
-      <p class="mono" style="color:var(--muted);margin-bottom:20px">Как проходит работа</p>
-      <p class="process__intro" data-words>Вы видите дизайн до того, как я начну разработку.</p>
-      <ol class="steps">
-        <li class="step" data-reveal><span class="step__num" aria-hidden="true">I</span><h3 class="step__title">Знакомство и задача</h3><p class="step__text">Обсуждаем ваш бизнес, для кого сайт и что на нём должно быть.</p></li>
-        <li class="step" data-reveal data-delay="1"><span class="step__num" aria-hidden="true">II</span><h3 class="step__title">Макет</h3><p class="step__text">Рисую дизайн, показываю, вносим правки.</p></li>
-        <li class="step" data-reveal data-delay="2"><span class="step__num" aria-hidden="true">III</span><h3 class="step__title">Разработка</h3><p class="step__text">Собираю сайт, настраиваю под телефоны, подключаю нужные модули.</p></li>
-        <li class="step" data-reveal data-delay="3"><span class="step__num" aria-hidden="true">IV</span><h3 class="step__title">Запуск и передача</h3><p class="step__text">Публикую сайт на вашем домене и передаю вам доступы.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- 5. ОТЗЫВ — [ЗАПОЛНИТЬ]. Блок скрыт (hidden), пока нет реального отзыва с разрешением клиента.
-       Чтобы показать: уберите слово hidden и впишите текст отзыва, имя и компанию. -->
-  <section class="section review" id="review" aria-labelledby="review-title" hidden>
-    <div class="wrap">
-      <h2 class="mono" id="review-title" style="color:var(--muted);margin-bottom:20px">Отзыв</h2>
-      <figure>
-        <blockquote><p>[ЗАПОЛНИТЬ: текст отзыва]</p></blockquote>
-        <figcaption class="mono">[ЗАПОЛНИТЬ: имя, компания]</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <!-- 6. КОНТАКТЫ -->
-  <section class="section dark contacts" id="contacts" aria-labelledby="contacts-title">
-    <div class="wrap contacts__grid">
-      <h2 class="contacts__title" id="contacts-title" data-reveal>Напишите — <i>обсудим</i> ваш сайт</h2>
+  <!-- 8. КОНТАКТЫ -->
+  <section class="contacts" id="contacts" aria-labelledby="contacts-title">
+    <div class="contacts__grid">
+      <h2 class="contacts__title" id="contacts-title" data-reveal>Напишите - <i>обсудим</i> ваш сайт</h2>
       <ul class="clist">
         <li data-reveal><a href="https://wa.me/79089884884" target="_blank" rel="noopener"><span class="clist__label">WhatsApp</span><span class="clist__value">+7 908 988-48-84</span><svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
         <li data-reveal data-delay="1"><a href="https://t.me/artyyin" target="_blank" rel="noopener"><span class="clist__label">Telegram</span><span class="clist__value">@artyyin</span><svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
@@ -217,19 +273,19 @@
   </section>
 </main>
 
-<footer class="dark foot">
-  <div class="wrap mono">
+<footer class="foot">
+  <div class="foot__in mono">
     <span>© <span id="year">2026</span> Артём Радыгин</span>
     <span>Веб-дизайн и разработка · Владивосток</span>
-    <!-- [ЗАПОЛНИТЬ при желании] статус: самозанятый / ИП, ИНН — только если хотите это показывать -->
-    <span>artemdesign.ru</span>
+    <a href="#top">Наверх ↑</a>
   </div>
 </footer>
+</div>
 
-<nav class="dock" id="dock" aria-label="Быстрая связь">
-  <a href="https://wa.me/79089884884" target="_blank" rel="noopener">WhatsApp</a>
-  <a href="https://t.me/artyyin" target="_blank" rel="noopener">Telegram</a>
-  <a href="https://max.ru/u/f9LHodD0cOJtEj8_iA19902Yo01-WHfpEOih9MLzcV7LoJ5UbYwZzejPh-I" target="_blank" rel="noopener">MAX</a>
+<nav class="dock" id="dock" aria-label="Быстрая связь" aria-hidden="true">
+  <a href="https://wa.me/79089884884" target="_blank" rel="noopener" tabindex="-1">WhatsApp</a>
+  <a href="https://t.me/artyyin" target="_blank" rel="noopener" tabindex="-1">Telegram</a>
+  <a href="https://max.ru/u/f9LHodD0cOJtEj8_iA19902Yo01-WHfpEOih9MLzcV7LoJ5UbYwZzejPh-I" target="_blank" rel="noopener" tabindex="-1">MAX</a>
 </nav>
 </body>
 </html>
